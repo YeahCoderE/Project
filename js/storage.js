@@ -6,4 +6,4 @@ function saveTodos(todos) {
   localStorage.setItem("todos", JSON.stringify(todos));
 }
 
-console.log("Storage Loaded Successfully");
+console.log("Storage Loaded Successfully but not really");
